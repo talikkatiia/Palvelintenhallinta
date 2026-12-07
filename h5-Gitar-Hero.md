@@ -44,6 +44,9 @@ Loin ensin turhan tiedoston `touch dumbfile` lisäsin muutoksen Gitiin `git add 
 
 ## d) Tukki
 
+Gitin logia tarkastelin `git log -p` se näyttää samalla mitä muutoksia olen tehnyt. Kuvassa näkyy date milloin muokkasin ja commit. Sekä sen, että muokkasin README.md tiedostoa poistin tekstin "test" ja lisäsin "testaus toimiiko :)". Myös author kohdassa nimeni ja sähköpostini näkyvät oikein.
+
+<img width="607" height="435" alt="image" src="https://github.com/user-attachments/assets/64d3f8a6-0ea3-4b92-b73f-0f265da7eebb" />
 
 ## e) Gitanbile
 
