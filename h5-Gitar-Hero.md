@@ -28,7 +28,7 @@ Luodaan uusi Github repo sunshine, johon lisäsin README ja lisenssiksi (GNU Gen
 
 ## b) Dolly
 
-Kloonasin sunshine repon virtuaalikoneelleni ''git clone git@github.com:talikkatiia/sunshine.git''
+Kloonasin sunshine repon virtuaalikoneelleni `git clone git@github.com:talikkatiia/sunshine.git` ja tein README tiedostoon muutoksia koneelta. 
 
 
 ## c) Doh! 
