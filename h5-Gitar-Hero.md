@@ -50,6 +50,17 @@ Gitin logia tarkastelin `git log -p` se näyttää samalla mitä muutoksia olen 
 
 ## e) Gitanbile
 
+Lisäsin ansible kansion versionhallintaan `git init` ja muutin portin 6379 -> porttiin 7777
+
+<img width="205" height="35" alt="image" src="https://github.com/user-attachments/assets/76c0d06b-d245-4fdb-891b-83b92c493a70" />
+
+<img width="191" height="35" alt="image" src="https://github.com/user-attachments/assets/0a8cac88-5386-41f3-b526-88b8cd3ef2de" />
+
+Ajoin ansible playbookin, testasin `redis-cli -p 7777 ping`, että portti toimii tuli vastaus PONG. Tämän jälkeen tein commitin.
+
+<img width="385" height="147" alt="image" src="https://github.com/user-attachments/assets/37a2bc90-8a81-4b05-a98b-8d7f80dcc945" />
+
+<img width="806" height="101" alt="image" src="https://github.com/user-attachments/assets/d1742eab-ac1c-42cc-84d1-a79deadeb443" />
 
 ## Lähteet
 
