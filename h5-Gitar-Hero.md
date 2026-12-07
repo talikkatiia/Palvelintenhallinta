@@ -38,8 +38,9 @@ Muutokset tulivat näkyviin githubiin.
 
 ## c) Doh! 
 
+Loin ensin turhan tiedoston `touch dumbfile` lisäsin muutoksen Gitiin `git add --all` tarkistin, että tiedosto lisätty staging alueelle `git status`. Tuhosin tämän muutoksen `git reset --hard` tämä palautti tiedostot viimeisimpään committiin ja poisti myös staging alueelle litäyty muutokset. Tarkistin lopputuloksen `git status` ja näkyi "nothing to commit, working tree clean"
 
-
+<img width="542" height="342" alt="image" src="https://github.com/user-attachments/assets/daa4f989-7927-4b82-bd25-c1bcfe523004" />
 
 ## d) Tukki
 
