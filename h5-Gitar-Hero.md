@@ -30,8 +30,15 @@ Luodaan uusi Github repo sunshine, johon lisäsin README ja lisenssiksi (GNU Gen
 
 Kloonasin sunshine repon virtuaalikoneelleni `git clone git@github.com:talikkatiia/sunshine.git` ja tein README tiedostoon muutoksia koneelta. 
 
+<img width="741" height="362" alt="image" src="https://github.com/user-attachments/assets/d3644029-bc3d-4721-a4bf-3fdb4b4b9d16" />
+
+Muutokset tulivat näkyviin githubiin.
+
+<img width="337" height="185" alt="image" src="https://github.com/user-attachments/assets/dcdb1d3a-ff03-4ac1-b3a7-92b7e29ce76a" />
 
 ## c) Doh! 
+
+
 
 
 ## d) Tukki
