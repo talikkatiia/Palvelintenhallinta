@@ -65,3 +65,5 @@ Ajoin ansible playbookin, testasin `redis-cli -p 7777 ping`, että portti toimii
 ## Lähteet
 
 Pro Git, 2ed: 1.3 Getting Started - What is Git? https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F 
+
+Chacon, S. & Starub, B. (2014). Pro Git, 2nd Edition. Gitin perusteet ja versionhallinta https://git-scm.com/book/en/v2?utm_source=chatgpt.com 
