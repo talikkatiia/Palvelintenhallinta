@@ -22,6 +22,9 @@ git push
 
 ## a) Online
 
+Luodaan uusi Github repo sunshine, johon lisäsin README ja lisenssiksi (GNU General Public License 3)
+
+<img width="902" height="677" alt="image" src="https://github.com/user-attachments/assets/acdf271b-347b-45eb-a88c-168aea390566" />
 
 ## b) Dolly
 
